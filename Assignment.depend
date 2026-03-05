@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1764518228 source:c:\users\user\documents\c programming\assignment\main.c
+	<stdio.h>
+	"visualnums.h"
+	"comparesets.h"
+
+1764776321 c:\users\user\documents\c programming\assignment\visualnums.h
+
+1764776276 c:\users\user\documents\c programming\assignment\comparesets.h
+
+1764776281 source:c:\users\user\documents\c programming\assignment\comparesets.c
+	<stdio.h>
+
+1764776302 source:c:\users\user\documents\c programming\assignment\visualnums.c
+	<stdio.h>
+
